@@ -4,7 +4,7 @@
 
 Switched from Windows just to game in peace. Broke a Linux Mint panel in hour two. Ended up here building **stella.OS**—a lean, terminal-first, zero-bloat Arch Linux ecosystem made for older hardware instead of hype cycles, wrapper museums, or AI-glued desktops.
 
-Currently a Class 10 student in Ranchi , juggling board exam prep with shipping pure-Bash and C utilities on a 2012 Dell Inspiron 15 3520.
+Currently a Class 10 student in Ranchi, juggling board exam prep with shipping pure-Bash and C utilities on a 2012 Dell Inspiron 15 3520.
 
 ---
 
@@ -47,5 +47,5 @@ Currently a Class 10 student in Ranchi , juggling board exam prep with shipping 
 ## Elsewhere
 
 - **GitHub:** [medhanshladha-eng](https://github.com/medhanshladha-eng)
-- **YouTube:** [@medhansladha07](https://www.youtube.com/@medhansladha07)
+- **YouTube:** [@medhanshladha07](https://www.youtube.com/@medhanshladha07)
 - **Instagram:** [@bmwfan.exe](https://www.instagram.com/bmwfan.exe/)
